@@ -2,19 +2,24 @@
 using namespace std;
 
 int main() {
-    int angka[5];
-    float total = 0;
-    float rata;
+    int jumlahMahasiswa = 5; 
+    float nilai[jumlahMahasiswa]; 
+    float totalNilai = 0; 
+    float rataRata; 
 
-    cout << "Masukkan 5 angka:" << endl;
-    for (int i = 0; i < 5; i++) {
-        cout << "Angka ke-" << i+1 << ": ";
-        cin >> angka[i];
-        total += angka[i];
+    cout << "Program Hitung Rata-rata Nilai Mahasiswa" << endl << endl;
+
+    cout << "Masukkan " << jumlahMahasiswa << " nilai mahasiswa:" << endl;
+    for (int i = 0; i < jumlahMahasiswa; i++) {
+        cout << "Nilai mahasiswa ke-" << i + 1 << ": ";
+        cin >> nilai[i];
+        totalNilai += nilai[i];
     }
 
-    rata = total/5;
-    cout << "Rata-rata: " << rata << endl;
+    rataRata = totalNilai / jumlahMahasiswa;
+
+    cout << "Total seluruh nilai: " << totalNilai << endl;
+    cout << "Rata-rata nilai mahasiswa: " << rataRata << endl;
 
     return 0;
 }
